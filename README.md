@@ -27,8 +27,6 @@
   <img align="center" alt="Linux Mint" height="60" width="80" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linuxmint/linuxmint-original.svg">
 </p>
 
-## 👾 Contribution Graph
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroOliveira000/PedroOliveira000/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PedroOliveira000/PedroOliveira000/output/pacman-contribution-graph.svg">
